@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Club de lecture - Médiathèque Les Mots Vifs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+<header>
+
+
+  <nav aria-label="Navigation principale">
+
+    <ul>
+      <li><h1 class="titre">Médiathèque Les Mots Vifs</h1></li>
+      <li><a href="#" aria-current="page">Club de lecture</a></li>
+      <li><a href="#">Actualités</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+
+
+  <section>
+    <h2 >Le club de lecture</h2>
+
+    <p>
+      Chaque mois, le club de lecture de la médiathèque réunit des lecteurs de tous horizons 
+      pour partager leurs impressions sur un ouvrage commun. Les séances sont ouvertes à tous 
+      dans une ambiance conviviale.
+    </p>
+
+    <figure>
+      <img src="salle-lecture.webp" alt="Salle de lecture avec fauteuils, tables et étagères remplies de livres">
+      <figcaption>La salle dédiée aux rencontres du club de lecture</figcaption>
+    </figure>
+  </section>
+
+  
+  <section>
+    <h2>Prochaines séances</h2>
+
+    <table>
+      <caption>Liste des quatre prochaines séances du club de lecture</caption>
+
+      <thead>
+        <tr>
+          <th scope="col">Date</th>
+          <th scope="col">Thème de la séance</th>
+          <th scope="col">Horaire</th>
+          <th scope="col">Places</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Jeudi 10 avril 2025</td>
+          <td>Littérature maghrébine contemporaine</td>
+          <td>18h00 - 20h00</td>
+          <td><span class="available">Disponible (10 places)</span></td>
+        </tr>
+
+        <tr>
+          <td>Jeudi 8 mai 2025</td>
+          <td>Romans graphiques et BD</td>
+          <td>18h00 - 20h00</td>
+          <td><span class="full">Complet</span></td>
+        </tr>
+
+        <tr>
+          <td>Jeudi 12 juin 2025</td>
+          <td>Science-fiction francophone</td>
+          <td>18h00 - 20h00</td>
+          <td><span class="available">Disponible (8 places)</span></td>
+        </tr>
+
+        <tr>
+          <td>Jeudi 10 juillet 2025</td>
+          <td>Littérature jeunesse</td>
+          <td>18h00 - 20h00</td>
+          <td><span class="available">Disponible (6 places)</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+  <section>
+    <h3>Questions fréquentes</h3>
+
+    <details>
+      <summary>Faut-il avoir lu le livre pour participer ?</summary>
+      <p>Non, vous pouvez participer même sans avoir lu le livre.</p>
+    </details>
+
+    <details>
+      <summary>Comment s'inscrire à une séance ?</summary>
+      <p>Vous pouvez vous inscrire via le formulaire ci-dessous.</p>
+    </details>
+
+    <details>
+      <summary>Les séances sont-elles accessibles aux personnes en situation de handicap ?</summary>
+      <p>Oui, la médiathèque est accessible à tous.</p>
+    </details>
+  </section>
+
+
+  <section>
+    <h3>Inscription à une séance</h3>
+
+    <form>
+      <label for="prenom">Prénom *</label>
+      <input type="text" id="prenom" name="prenom" required>
+
+      <label for="nom">Nom *</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="email">Adresse e-mail *</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="seance">Séance souhaitée *</label>
+      <select id="seance" name="seance" required>
+        <option value="">-- Choisir une séance --</option>
+        <option>10 avril - Littérature maghrébine</option>
+        <option>8 mai - BD</option>
+        <option>12 juin - Science-fiction</option>
+        <option>10 juillet - Jeunesse</option>
+      </select>
+
+      <button type="submit">S'inscrire à la séance</button>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>Médiathèque Les Mots Vifs</strong></p>
+  <p>12 rue de la Lecture, 75012 Paris</p>
+  <p>Tél : 01 23 45 67 89</p>
+
+  <p>
+    <a href="test.html">Résultats des tests d'accessibilité</a>
+  </p>
+</footer>
+
+</body>
+</html>
